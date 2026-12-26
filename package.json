@@ -1,5 +1,5 @@
 {
-  "name": "crossword-sudoku-nonogram",
+  "name": "crossword-sudoku-nonogram-generator",
   "version": "1.0.0",
   "description": "Crossword generator from your own words, printable sudoku with answers and nonograms (picross). Vector SVG in mm, any alphabet, no dependencies.",
   "type": "module",
@@ -33,7 +33,7 @@
   "homepage": "https://gazetify.nsju.org.ua/en/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DanikVR/crossword-sudoku-nonogram.git"
+    "url": "git+https://github.com/DanikVR/crossword-sudoku-nonogram-generator.git"
   },
   "author": "Valerii Danyuk (https://1001site.com)",
   "license": "SEE LICENSE IN LICENSE.md",

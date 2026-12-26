@@ -4,7 +4,7 @@
 
 Make a **crossword from your own words**, a **printable sudoku with answers** or a **nonogram** (picross, Japanese crossword) as vector SVG in millimetres. Plain JavaScript, no dependencies, browser and Node, any alphabet.
 
-[**Arrowword maker with a keyword: open Gazetify →**](https://gazetify.nsju.org.ua/en/) · [Newspaper templates](https://github.com/DanikVR/newspaper-templates) · [Who may use it](#license)
+[**Arrowword maker with a keyword: open Gazetify →**](https://gazetify.nsju.org.ua/en/) · [Newspaper templates](https://github.com/DanikVR/newspaper-templates-pdf-html) · [Who may use it](#license)
 
 <a href="https://gazetify.nsju.org.ua/en/"><img src="media/making-an-arrowword.gif" alt="Arrowword maker with a keyword: open Gazetify" width="760"></a>
 
@@ -22,7 +22,7 @@ An arrowword being made in Gazetify for the real January 2027 issue of the Ukrai
 
 PDF: [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Русский](examples/puzzles-ru.pdf) · [Polski](examples/puzzles-pl.pdf) · [Deutsch](examples/puzzles-de.pdf) · [Français](examples/puzzles-fr.pdf)
 
-[**danikvr.github.io/crossword-sudoku-nonogram**](https://danikvr.github.io/crossword-sudoku-nonogram/)
+[**danikvr.github.io/crossword-sudoku-nonogram-generator**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/)
 
 Your own puzzles in the browser: `npx serve .` in this folder, then open the address it prints.
 

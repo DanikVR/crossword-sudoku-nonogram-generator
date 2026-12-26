@@ -4,7 +4,7 @@
 
 Составьте **кроссворд из своих слов**, **судоку с ответами** или **японский кроссворд**: векторный SVG в миллиметрах, готовый распечатать. Чистый JavaScript без зависимостей, в браузере и Node, любой алфавит.
 
-[**Создать сканворд онлайн с ключевым словом: Gazetify →**](https://gazetify.nsju.org.ua/ru/) · [Шаблоны газет](https://github.com/DanikVR/newspaper-templates/blob/main/README.ru.md) · [Кто может пользоваться](#license)
+[**Создать сканворд онлайн с ключевым словом: Gazetify →**](https://gazetify.nsju.org.ua/ru/) · [Шаблоны газет](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.ru.md) · [Кто может пользоваться](#license)
 
 <a href="https://gazetify.nsju.org.ua/ru/"><img src="media/making-an-arrowword.gif" alt="Создать сканворд онлайн с ключевым словом: Gazetify" width="760"></a>
 
@@ -22,7 +22,7 @@
 
 PDF: [Русский](examples/puzzles-ru.pdf) · [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Polski](examples/puzzles-pl.pdf) · [Deutsch](examples/puzzles-de.pdf) · [Français](examples/puzzles-fr.pdf)
 
-[**danikvr.github.io/crossword-sudoku-nonogram**](https://danikvr.github.io/crossword-sudoku-nonogram/)
+[**danikvr.github.io/crossword-sudoku-nonogram-generator**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/)
 
 Свои головоломки в браузере: `npx serve .` в этой папке, потом откройте адрес, который он покажет.
 
