@@ -4,6 +4,8 @@
 
 Erstellen Sie ein **Kreuzworträtsel aus eigenen Wörtern**, ein **Sudoku mit Lösung** oder ein **Nonogramm** (japanisches Kreuzworträtsel) als Vektor-SVG in Millimetern, fertig zum Ausdrucken. Reines JavaScript ohne Abhängigkeiten, im Browser und in Node, für jedes Alphabet.
 
+[**Kreuzworträtsel online kostenlos erstellen →**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/de/)
+
 [**Schwedenrätsel online erstellen, mit Lösungswort: Gazetify →**](https://gazetify.nsju.org.ua/de/) · [Zeitungsvorlagen](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.de.md) · [Wer es nutzen darf](#license)
 
 <a href="https://gazetify.nsju.org.ua/de/"><img src="media/making-an-arrowword.gif" alt="Schwedenrätsel online erstellen, mit Lösungswort: Gazetify" width="760"></a>
@@ -21,8 +23,6 @@ So entsteht in Gazetify ein Schwedenrätsel für die echte Januarausgabe der ukr
 ## Zum Ausdrucken, mit Lösungen
 
 PDF: [Deutsch](examples/puzzles-de.pdf) · [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Русский](examples/puzzles-ru.pdf) · [Polski](examples/puzzles-pl.pdf) · [Français](examples/puzzles-fr.pdf)
-
-[**danikvr.github.io/crossword-sudoku-nonogram-generator**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/)
 
 Eigene Rätsel im Browser: `npx serve .` in diesem Ordner, dann die angezeigte Adresse öffnen.
 

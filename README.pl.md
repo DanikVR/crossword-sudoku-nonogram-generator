@@ -4,6 +4,8 @@
 
 Ułóż **krzyżówkę z własnych słów**, **sudoku z rozwiązaniem** lub **obrazek logiczny** (nonogram): wektorowy SVG w milimetrach, gotowy do druku. Czysty JavaScript bez zależności, w przeglądarce i Node, dowolny alfabet.
 
+[**Ułóż krzyżówkę online za darmo →**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/pl/)
+
 [**Krzyżówka panoramiczna online z hasłem: Gazetify →**](https://gazetify.nsju.org.ua/pl/) · [Szablony gazet](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.pl.md) · [Kto może korzystać](#license)
 
 <a href="https://gazetify.nsju.org.ua/pl/"><img src="media/making-an-arrowword.gif" alt="Krzyżówka panoramiczna online z hasłem: Gazetify" width="760"></a>
@@ -21,8 +23,6 @@ Tak w Gazetify powstaje krzyżówka panoramiczna do prawdziwego styczniowego num
 ## Do druku, z rozwiązaniami
 
 PDF: [Polski](examples/puzzles-pl.pdf) · [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Русский](examples/puzzles-ru.pdf) · [Deutsch](examples/puzzles-de.pdf) · [Français](examples/puzzles-fr.pdf)
-
-[**danikvr.github.io/crossword-sudoku-nonogram-generator**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/)
 
 Własne łamigłówki w przeglądarce: `npx serve .` w tym folderze, potem otwórz podany adres.
 

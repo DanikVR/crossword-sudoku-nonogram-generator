@@ -4,6 +4,8 @@
 
 Créez des **mots croisés avec vos propres mots**, un **sudoku avec solution** ou un **nonogramme** (picross, logigraphe) en SVG vectoriel, en millimètres, prêt à imprimer. JavaScript pur, sans dépendances, navigateur et Node, tous les alphabets.
 
+[**Créer des mots croisés en ligne, gratuit →**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/fr/)
+
 [**Créer des mots fléchés en ligne avec un mot-clé : Gazetify →**](https://gazetify.nsju.org.ua/fr/) · [Modèles de journaux](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.fr.md) · [Qui peut l’utiliser](#license)
 
 <a href="https://gazetify.nsju.org.ua/fr/"><img src="media/making-an-arrowword.gif" alt="Créer des mots fléchés en ligne avec un mot-clé : Gazetify" width="760"></a>
@@ -21,8 +23,6 @@ Voici comment Gazetify construit une grille de mots fléchés pour le vrai numé
 ## À imprimer, avec solutions
 
 PDF: [Français](examples/puzzles-fr.pdf) · [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Русский](examples/puzzles-ru.pdf) · [Polski](examples/puzzles-pl.pdf) · [Deutsch](examples/puzzles-de.pdf)
-
-[**danikvr.github.io/crossword-sudoku-nonogram-generator**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/)
 
 Vos propres jeux dans le navigateur : `npx serve .` dans ce dossier, puis ouvrez l’adresse affichée.
 

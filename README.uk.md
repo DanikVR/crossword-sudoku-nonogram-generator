@@ -4,6 +4,8 @@
 
 Створіть **кросворд зі своїх слів**, **судоку з відповідями** або **японський кросворд**: векторний SVG у міліметрах, готовий роздрукувати. Чистий JavaScript без залежностей, у браузері та Node, будь-яка абетка.
 
+[**Створити кросворд онлайн безкоштовно →**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/uk/)
+
 [**Створити сканворд онлайн із ключовим словом: Gazetify →**](https://gazetify.nsju.org.ua/) · [Шаблони газет](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.uk.md) · [Хто може користуватися](#license)
 
 <a href="https://gazetify.nsju.org.ua/"><img src="media/making-an-arrowword.gif" alt="Створити сканворд онлайн із ключовим словом: Gazetify" width="760"></a>
@@ -21,8 +23,6 @@
 ## Роздрукувати з відповідями
 
 PDF: [Українська](examples/puzzles-uk.pdf) · [English](examples/puzzles-en.pdf) · [Русский](examples/puzzles-ru.pdf) · [Polski](examples/puzzles-pl.pdf) · [Deutsch](examples/puzzles-de.pdf) · [Français](examples/puzzles-fr.pdf)
-
-[**danikvr.github.io/crossword-sudoku-nonogram-generator**](https://danikvr.github.io/crossword-sudoku-nonogram-generator/)
 
 Свої головоломки в браузері: `npx serve .` у цій папці, потім відкрийте адресу, яку він покаже.
 

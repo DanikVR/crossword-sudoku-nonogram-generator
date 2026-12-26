@@ -1,45 +1,23 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Crossword generator from your own words, printable sudoku and nonograms</title>
-<meta name="description" content="Make a printable crossword from your own words, a sudoku or a nonogram in the browser and save it as vector SVG. English, Ukrainian, Russian, Polish, German, French.">
-<style>
-*{box-sizing:border-box}html{scrollbar-width:none}::-webkit-scrollbar{display:none}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#1d2129;background:#f7f1e3}
-main{max-width:1080px;margin:auto;padding:28px 18px}h1{font-size:clamp(26px,5vw,42px);line-height:1.1;margin:0 0 8px}a{color:#b8472a}
-.bar{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}button,select{font:inherit;min-height:42px;padding:0 16px;border-radius:8px;border:1px solid #cdbf9f;background:#fff;color:inherit;cursor:pointer}
-button[aria-pressed=true],.go{background:#b8472a;border-color:#b8472a;color:#fff}.two{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
-textarea{width:100%;height:300px;font:14px/1.5 ui-monospace,monospace;padding:12px;border-radius:8px;border:1px solid #cdbf9f;resize:vertical}#out{background:#fff;padding:18px;border-radius:8px}#out svg{display:block;max-width:100%;height:auto;margin:auto}
-ol,p{margin:8px 0}.cl{columns:2 220px;font-size:14px;margin-top:16px}[hidden]{display:none!important}
-</style></head><body><main>
-<h1>Crossword, sudoku and nonogram for print</h1>
-<p>Everything runs in this page; nothing is sent anywhere. Dense arrowwords (scanwords) with pictures, page layout and a print-ready PDF are in <a href="https://gazetify.nsju.org.ua/en/">Gazetify</a>.</p>
+<title>Crossword generator from your own words, sudoku and nonograms to print</title><meta name="description" content="Free online crossword maker: type your words and clues, get a crossword, a sudoku with answers or a nonogram, print it or save it as SVG. No sign-up."><link rel="canonical" href="https://danikvr.github.io/crossword-sudoku-nonogram-generator/">
+<link rel="alternate" hreflang="en" href="https://danikvr.github.io/crossword-sudoku-nonogram-generator/"><link rel="alternate" hreflang="uk" href="https://danikvr.github.io/crossword-sudoku-nonogram-generator/uk/"><link rel="alternate" hreflang="ru" href="https://danikvr.github.io/crossword-sudoku-nonogram-generator/ru/"><link rel="alternate" hreflang="pl" href="https://danikvr.github.io/crossword-sudoku-nonogram-generator/pl/"><link rel="alternate" hreflang="de" href="https://danikvr.github.io/crossword-sudoku-nonogram-generator/de/"><link rel="alternate" hreflang="fr" href="https://danikvr.github.io/crossword-sudoku-nonogram-generator/fr/"><link rel="alternate" hreflang="x-default" href="https://danikvr.github.io/crossword-sudoku-nonogram-generator/">
+<meta property="og:type" content="website"><meta property="og:title" content="Crossword generator from your own words, sudoku and nonograms to print"><meta property="og:description" content="Free online crossword maker: type your words and clues, get a crossword, a sudoku with answers or a nonogram, print it or save it as SVG. No sign-up."><meta property="og:url" content="https://danikvr.github.io/crossword-sudoku-nonogram-generator/"><meta property="og:image" content="https://danikvr.github.io/crossword-sudoku-nonogram-generator/media/card.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23a33c20' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M1 3h6v2H1zM3 1h2v6H3z'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Crossword generator from your own words, sudoku and nonograms to print","description":"Free online crossword maker: type your words and clues, get a crossword, a sudoku with answers or a nonogram, print it or save it as SVG. No sign-up.","url":"https://danikvr.github.io/crossword-sudoku-nonogram-generator/","inLanguage":"en","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true}</script>
+<link rel="stylesheet" href="./site/style.css"></head><body><main>
+<nav><b>English</b><a href="./uk/" hreflang="uk">Українська</a><a href="./ru/" hreflang="ru">Русский</a><a href="./pl/" hreflang="pl">Polski</a><a href="./de/" hreflang="de">Deutsch</a><a href="./fr/" hreflang="fr">Français</a></nav>
+<h1>Crossword generator from your own words, sudoku and nonograms to print</h1><p>Type your words, press one button, print. Free, without registration; your words stay in your browser.</p>
 <div class="bar" id="kinds"><button data-k="cross" aria-pressed="true">Crossword</button><button data-k="sudoku" aria-pressed="false">Sudoku</button><button data-k="nono" aria-pressed="false">Nonogram</button></div>
 <div class="two"><div>
-<div id="cross"><label>Words <select id="lang"><option value="en">English</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label><p>One per line: word — clue</p><textarea id="words" spellcheck="false" aria-label="Your words"></textarea></div>
+<div id="cross"><label for="words">Your words, one per line: word — clue</label><textarea id="words" spellcheck="false"></textarea></div>
 <div id="sudoku" hidden><label>Level <select id="level"><option value="1">Easy</option><option value="2">Medium</option><option value="3">Hard</option></select></label> <label>Size <select id="size"><option value="9">9 × 9</option><option value="6">6 × 6, for children</option></select></label></div>
 <div id="nono" hidden><label>Picture <select id="pic"></select></label></div>
-<div class="bar"><button class="go" id="make">Make another</button><button id="ans" aria-pressed="false">Show answers</button><button id="save">Save SVG</button></div><p id="say" role="status"></p></div>
-<div id="out"></div></div></main>
-<script type="module">
-import { makeCrossword, makeSudoku, crosswordSvg, sudokuSvg, nonogramSvg } from './src/index.js'; import { WORDS } from './examples/words.js'; import { PICTURES } from './examples/pictures.js';
-const $ = (s) => document.getElementById(s), LIST = { en: ['Across', 'Down'], uk: ['По горизонталі', 'По вертикалі'], ru: ['По горизонтали', 'По вертикали'], pl: ['Poziomo', 'Pionowo'], de: ['Waagerecht', 'Senkrecht'], fr: ['Horizontalement', 'Verticalement'] };
-let kind = 'cross', seed = 1, cur = null, answer = false;
-const fill = () => { $('words').value = WORDS[$('lang').value].split('|').map((s) => s.replace(':', ' — ')).join('\n'); };
-$('pic').innerHTML = Object.keys(PICTURES).map((k) => `<option>${k}</option>`).join('');
-const say = (t) => { $('say').textContent = t; };
-function make() {
-  say('');
-  if (kind === 'cross') { const l = $('words').value.split('\n').map((s) => { const [word, ...c] = s.split(/\s+[—–-]\s+/); return { word, clue: c.join(' - ') }; }).filter((w) => w.word?.trim()); cur = makeCrossword(l, { width: 16, height: 16, seed }); if (!cur) say('At least two words of three letters or more are needed.'); else if (cur.left.length) say('Did not fit: ' + cur.left.join(', ')); }
-  else if (kind === 'sudoku') cur = makeSudoku({ n: +$('size').value, level: +$('level').value, seed }); else cur = PICTURES[$('pic').value];
-  draw();
-}
-const svg = () => !cur ? '' : kind === 'cross' ? crosswordSvg(cur, { answer }) : kind === 'sudoku' ? sudokuSvg(cur, { cell: 12, answer }) : nonogramSvg(cur, { cell: 6, answer });
-function draw() {
-  const out = $('out'); out.innerHTML = svg(); if (kind !== 'cross' || !cur) return;
-  const box = document.createElement('div'); box.className = 'cl'; ['a', 'd'].forEach((d, i) => { const p = document.createElement('p'), b = document.createElement('b'); b.textContent = LIST[$('lang').value][i] + '. '; p.append(b, cur.words.filter((w) => w.dir === d).map((w) => `${w.n}. ${w.clue || '…'}`).join(' ')); box.append(p); }); out.append(box);
-}
-$('kinds').onclick = (e) => { const k = e.target.dataset.k; if (!k) return; kind = k; for (const b of $('kinds').children) b.setAttribute('aria-pressed', b === e.target); for (const x of ['cross', 'sudoku', 'nono']) $(x).hidden = x !== k; make(); };
-$('make').onclick = () => { seed++; if (kind === 'nono') { const s = $('pic'); s.selectedIndex = (s.selectedIndex + 1) % s.length; } make(); };
-$('ans').onclick = () => { answer = !answer; $('ans').setAttribute('aria-pressed', answer); draw(); };
-$('save').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([svg()], { type: 'image/svg+xml' })); a.download = `${kind}.svg`; a.click(); };
-$('lang').onchange = () => { fill(); make(); }; for (const x of ['level', 'size', 'pic', 'words']) $(x).onchange = make; fill(); make();
-</script></body></html>
+<div class="bar"><button class="go" id="make">Make another</button><button id="ans" aria-pressed="false">Answers</button><button id="print">Print</button><button id="save">Save SVG</button></div><p id="say" role="status"></p></div>
+<div id="out"></div></div>
+<h2>How it works</h2><ol class="steps"><li>Choose a puzzle and type your own words with clues, or leave the ready ones.</li><li>Press “Make another” until you like the grid. “Answers” shows the solution.</li><li>Print the page, or save SVG and place it in your newspaper, book or lesson.</li></ol>
+<h2>Need an arrowword for a newspaper?</h2><p>The arrowword maker is in Gazetify, an AI layout program for newspapers: it builds the grid on the page, adds clues, pictures, a keyword and a QR code with the answers. In the video, a real issue of “Moi lita” is being made; the wait is shortened.</p><div class="bar"><a class="btn go" href="https://gazetify.nsju.org.ua/en/">Open Gazetify</a></div>
+<video src="./media/making-an-arrowword.mp4" poster="./media/poster.jpg" width="1280" height="800" controls muted playsinline preload="none"></video>
+<h2>Puzzles in real newspapers</h2><p>January 2027 issues. Click a page to open the PDF.</p><div class="pages"><a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="./media/real-moi-lita-uk-13.webp" alt="Puzzles in real newspapers" loading="lazy"></a><a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="./media/real-moi-lita-uk-16.webp" alt="Puzzles in real newspapers" loading="lazy"></a><a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="./media/real-pensionnaya-uk-04.webp" alt="Puzzles in real newspapers" loading="lazy"></a><a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="./media/real-sovetchitsa-ru-04.webp" alt="Puzzles in real newspapers" loading="lazy"></a></div>
+<h2>Development and custom work</h2><p>I develop software professionally and take orders: your own puzzles, a feature for your newsroom, integration with your site. Fast, well made, affordable. Write to me, and I will also give you test access to Gazetify.</p><div class="bar"><a class="btn go" href="https://t.me/GuruAppSheet">Write in Telegram</a><a class="btn" href="https://github.com/DanikVR/crossword-sudoku-nonogram-generator">Source code on GitHub</a></div><p>The code is free for non-commercial use; for commercial use, write in Telegram.</p>
+</main><script type="application/json" id="t">{"few":"At least two words of three letters or more are needed.","left":"Did not fit:","dir":["Across","Down"]}</script><script type="module" src="./site/app.js"></script></body></html>
