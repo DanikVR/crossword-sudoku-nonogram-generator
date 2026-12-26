@@ -22,6 +22,8 @@ Voici comment Gazetify construit une grille de mots fléchés pour le vrai numé
 
 PDF: [Français](examples/puzzles-fr.pdf) · [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Русский](examples/puzzles-ru.pdf) · [Polski](examples/puzzles-pl.pdf) · [Deutsch](examples/puzzles-de.pdf)
 
+[**danikvr.github.io/crossword-sudoku-nonogram**](https://danikvr.github.io/crossword-sudoku-nonogram/)
+
 Vos propres jeux dans le navigateur : `npx serve .` dans ce dossier, puis ouvrez l’adresse affichée.
 
 ## Dans votre code

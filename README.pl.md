@@ -22,6 +22,8 @@ Tak w Gazetify powstaje krzyżówka panoramiczna do prawdziwego styczniowego num
 
 PDF: [Polski](examples/puzzles-pl.pdf) · [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Русский](examples/puzzles-ru.pdf) · [Deutsch](examples/puzzles-de.pdf) · [Français](examples/puzzles-fr.pdf)
 
+[**danikvr.github.io/crossword-sudoku-nonogram**](https://danikvr.github.io/crossword-sudoku-nonogram/)
+
 Własne łamigłówki w przeglądarce: `npx serve .` w tym folderze, potem otwórz podany adres.
 
 ## W Twoim kodzie

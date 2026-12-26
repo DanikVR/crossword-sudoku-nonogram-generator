@@ -22,6 +22,8 @@ So entsteht in Gazetify ein Schwedenrätsel für die echte Januarausgabe der ukr
 
 PDF: [Deutsch](examples/puzzles-de.pdf) · [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Русский](examples/puzzles-ru.pdf) · [Polski](examples/puzzles-pl.pdf) · [Français](examples/puzzles-fr.pdf)
 
+[**danikvr.github.io/crossword-sudoku-nonogram**](https://danikvr.github.io/crossword-sudoku-nonogram/)
+
 Eigene Rätsel im Browser: `npx serve .` in diesem Ordner, dann die angezeigte Adresse öffnen.
 
 ## In Ihrem Code

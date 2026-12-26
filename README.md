@@ -22,6 +22,8 @@ An arrowword being made in Gazetify for the real January 2027 issue of the Ukrai
 
 PDF: [English](examples/puzzles-en.pdf) · [Українська](examples/puzzles-uk.pdf) · [Русский](examples/puzzles-ru.pdf) · [Polski](examples/puzzles-pl.pdf) · [Deutsch](examples/puzzles-de.pdf) · [Français](examples/puzzles-fr.pdf)
 
+[**danikvr.github.io/crossword-sudoku-nonogram**](https://danikvr.github.io/crossword-sudoku-nonogram/)
+
 Your own puzzles in the browser: `npx serve .` in this folder, then open the address it prints.
 
 ## In your code

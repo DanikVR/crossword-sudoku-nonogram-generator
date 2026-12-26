@@ -22,6 +22,8 @@
 
 PDF: [Українська](examples/puzzles-uk.pdf) · [English](examples/puzzles-en.pdf) · [Русский](examples/puzzles-ru.pdf) · [Polski](examples/puzzles-pl.pdf) · [Deutsch](examples/puzzles-de.pdf) · [Français](examples/puzzles-fr.pdf)
 
+[**danikvr.github.io/crossword-sudoku-nonogram**](https://danikvr.github.io/crossword-sudoku-nonogram/)
+
 Свої головоломки в браузері: `npx serve .` у цій папці, потім відкрийте адресу, яку він покаже.
 
 ## У вашому коді
