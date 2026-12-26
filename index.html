@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crossword generator from your own words, printable sudoku and nonograms</title>
+<meta name="description" content="Make a printable crossword from your own words, a sudoku or a nonogram in the browser and save it as vector SVG. English, Ukrainian, Russian, Polish, German, French.">
+<style>
+*{box-sizing:border-box}html{scrollbar-width:none}::-webkit-scrollbar{display:none}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#1d2129;background:#f7f1e3}
+main{max-width:1080px;margin:auto;padding:28px 18px}h1{font-size:clamp(26px,5vw,42px);line-height:1.1;margin:0 0 8px}a{color:#b8472a}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}button,select{font:inherit;min-height:42px;padding:0 16px;border-radius:8px;border:1px solid #cdbf9f;background:#fff;color:inherit;cursor:pointer}
+button[aria-pressed=true],.go{background:#b8472a;border-color:#b8472a;color:#fff}.two{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+textarea{width:100%;height:300px;font:14px/1.5 ui-monospace,monospace;padding:12px;border-radius:8px;border:1px solid #cdbf9f;resize:vertical}#out{background:#fff;padding:18px;border-radius:8px}#out svg{display:block;max-width:100%;height:auto;margin:auto}
+ol,p{margin:8px 0}.cl{columns:2 220px;font-size:14px;margin-top:16px}[hidden]{display:none!important}
+</style></head><body><main>
+<h1>Crossword, sudoku and nonogram for print</h1>
+<p>Everything runs in this page; nothing is sent anywhere. Dense arrowwords (scanwords) with pictures, page layout and a print-ready PDF are in <a href="https://gazetify.nsju.org.ua/en/">Gazetify</a>.</p>
+<div class="bar" id="kinds"><button data-k="cross" aria-pressed="true">Crossword</button><button data-k="sudoku" aria-pressed="false">Sudoku</button><button data-k="nono" aria-pressed="false">Nonogram</button></div>
+<div class="two"><div>
+<div id="cross"><label>Words <select id="lang"><option value="en">English</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label><p>One per line: word — clue</p><textarea id="words" spellcheck="false" aria-label="Your words"></textarea></div>
+<div id="sudoku" hidden><label>Level <select id="level"><option value="1">Easy</option><option value="2">Medium</option><option value="3">Hard</option></select></label> <label>Size <select id="size"><option value="9">9 × 9</option><option value="6">6 × 6, for children</option></select></label></div>
+<div id="nono" hidden><label>Picture <select id="pic"></select></label></div>
+<div class="bar"><button class="go" id="make">Make another</button><button id="ans" aria-pressed="false">Show answers</button><button id="save">Save SVG</button></div><p id="say" role="status"></p></div>
+<div id="out"></div></div></main>
+<script type="module">
+import { makeCrossword, makeSudoku, crosswordSvg, sudokuSvg, nonogramSvg } from './src/index.js'; import { WORDS } from './examples/words.js'; import { PICTURES } from './examples/pictures.js';
+const $ = (s) => document.getElementById(s), LIST = { en: ['Across', 'Down'], uk: ['По горизонталі', 'По вертикалі'], ru: ['По горизонтали', 'По вертикали'], pl: ['Poziomo', 'Pionowo'], de: ['Waagerecht', 'Senkrecht'], fr: ['Horizontalement', 'Verticalement'] };
+let kind = 'cross', seed = 1, cur = null, answer = false;
+const fill = () => { $('words').value = WORDS[$('lang').value].split('|').map((s) => s.replace(':', ' — ')).join('\n'); };
+$('pic').innerHTML = Object.keys(PICTURES).map((k) => `<option>${k}</option>`).join('');
+const say = (t) => { $('say').textContent = t; };
+function make() {
+  say('');
+  if (kind === 'cross') { const l = $('words').value.split('\n').map((s) => { const [word, ...c] = s.split(/\s+[—–-]\s+/); return { word, clue: c.join(' - ') }; }).filter((w) => w.word?.trim()); cur = makeCrossword(l, { width: 16, height: 16, seed }); if (!cur) say('At least two words of three letters or more are needed.'); else if (cur.left.length) say('Did not fit: ' + cur.left.join(', ')); }
+  else if (kind === 'sudoku') cur = makeSudoku({ n: +$('size').value, level: +$('level').value, seed }); else cur = PICTURES[$('pic').value];
+  draw();
+}
+const svg = () => !cur ? '' : kind === 'cross' ? crosswordSvg(cur, { answer }) : kind === 'sudoku' ? sudokuSvg(cur, { cell: 12, answer }) : nonogramSvg(cur, { cell: 6, answer });
+function draw() {
+  const out = $('out'); out.innerHTML = svg(); if (kind !== 'cross' || !cur) return;
+  const box = document.createElement('div'); box.className = 'cl'; ['a', 'd'].forEach((d, i) => { const p = document.createElement('p'), b = document.createElement('b'); b.textContent = LIST[$('lang').value][i] + '. '; p.append(b, cur.words.filter((w) => w.dir === d).map((w) => `${w.n}. ${w.clue || '…'}`).join(' ')); box.append(p); }); out.append(box);
+}
+$('kinds').onclick = (e) => { const k = e.target.dataset.k; if (!k) return; kind = k; for (const b of $('kinds').children) b.setAttribute('aria-pressed', b === e.target); for (const x of ['cross', 'sudoku', 'nono']) $(x).hidden = x !== k; make(); };
+$('make').onclick = () => { seed++; if (kind === 'nono') { const s = $('pic'); s.selectedIndex = (s.selectedIndex + 1) % s.length; } make(); };
+$('ans').onclick = () => { answer = !answer; $('ans').setAttribute('aria-pressed', answer); draw(); };
+$('save').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([svg()], { type: 'image/svg+xml' })); a.download = `${kind}.svg`; a.click(); };
+$('lang').onchange = () => { fill(); make(); }; for (const x of ['level', 'size', 'pic', 'words']) $(x).onchange = make; fill(); make();
+</script></body></html>
